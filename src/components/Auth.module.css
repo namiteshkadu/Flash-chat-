@@ -142,3 +142,62 @@
 .switchLink a:hover {
   text-decoration: underline;
 }
+
+.passWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.passWrap input {
+  width: 100%;
+  padding-right: 4rem;
+}
+
+.showBtn {
+  position: absolute;
+  right: 0.75rem;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.4);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.showBtn:hover {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.forgotRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -4px;
+}
+
+.forgotBtn {
+  background: none;
+  border: none;
+  color: #a78bfa;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 0;
+  transition: opacity 0.2s;
+}
+
+.forgotBtn:hover {
+  opacity: 0.7;
+}
+
+.success {
+  background: rgba(167, 139, 250, 0.1);
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  color: #a78bfa;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  margin-bottom: 1.25rem;
+}
